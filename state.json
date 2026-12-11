@@ -8,9 +8,7 @@
       "city_path": "coim",
       "url": "https://in.bookmyshow.com/cinemas/coim/kg-cinemas-coimbatore/buytickets/KGCM/20261217",
       "showtimes": [
-        "Book 09:30 AM",
-        "Book 01:00 PM",
-        "Book 10:55 PM"
+        "Book 09:30 AM"
       ]
     },
     "KGNR": {
@@ -37,7 +35,7 @@
       "city_path": "coim",
       "url": "https://in.bookmyshow.com/cinemas/coim/broadway-cinemas-coimbatore/buytickets/BWCB/20261217",
       "showtimes": [
-        "Book 08:10 PM"
+        "Book 06:00 AM"
       ]
     },
     "PFSC": {
@@ -51,5 +49,5 @@
       ]
     }
   },
-  "checked_at": 1796963524
+  "checked_at": 1797023949
 }
