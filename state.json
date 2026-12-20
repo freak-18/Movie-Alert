@@ -67,12 +67,9 @@
       "city_path": "coim",
       "url": "https://in.bookmyshow.com/cinemas/coim/karpagam-theatres-4k-dolby-atmos-coimbatore/buytickets/KARP/20261217",
       "showtimes": [
-        "Book 01:30 PM",
-        "Book 04:45 PM",
-        "Book 08:00 PM",
-        "Book 11:15 PM"
+        "Book 08:00 PM"
       ]
     }
   },
-  "checked_at": 1797752799
+  "checked_at": 1797774740
 }
