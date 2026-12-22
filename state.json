@@ -8,7 +8,7 @@
       "city_path": "coim",
       "url": "https://in.bookmyshow.com/cinemas/coim/kg-cinemas-coimbatore/buytickets/KGCM/20261217",
       "showtimes": [
-        "Book 04:05 PM"
+        "Book 10:55 PM"
       ]
     },
     "KGNR": {
@@ -18,7 +18,7 @@
       "city_path": "coimbatore",
       "url": "https://in.bookmyshow.com/cinemas/coimbatore/karpagam-grandplex-sundarapuram/buytickets/KGNR/20261217",
       "showtimes": [
-        "Book 06:50 PM"
+        "Book 10:45 PM"
       ]
     },
     "PBMC": {
@@ -28,7 +28,7 @@
       "city_path": "coim",
       "url": "https://in.bookmyshow.com/cinemas/coim/pvr-brookefields-mall-coimbatore/buytickets/PBMC/20261217",
       "showtimes": [
-        "Book 04:05 PM"
+        "Book 10:55 PM"
       ]
     },
     "BWCB": {
@@ -38,7 +38,7 @@
       "city_path": "coim",
       "url": "https://in.bookmyshow.com/cinemas/coim/broadway-cinemas-coimbatore/buytickets/BWCB/20261217",
       "showtimes": [
-        "Book 04:05 PM"
+        "Book 11:00 PM"
       ]
     },
     "PFSC": {
@@ -48,7 +48,7 @@
       "city_path": "coim",
       "url": "https://in.bookmyshow.com/cinemas/coim/pvr-alveal-fun-savvy-mall-coimbatore/buytickets/PFSC/20261217",
       "showtimes": [
-        "Book 04:10 PM"
+        "Book 10:50 PM"
       ]
     },
     "KARP": {
@@ -58,9 +58,9 @@
       "city_path": "coim",
       "url": "https://in.bookmyshow.com/cinemas/coim/karpagam-theatres-4k-dolby-atmos-coimbatore/buytickets/KARP/20261217",
       "showtimes": [
-        "Book 07:00 PM"
+        "Book 11:00 AM"
       ]
     }
   },
-  "checked_at": 1797936051
+  "checked_at": 1797961305
 }
