@@ -8,7 +8,8 @@
       "city_path": "coim",
       "url": "https://in.bookmyshow.com/cinemas/coim/kg-cinemas-coimbatore/buytickets/KGCM/20261217",
       "showtimes": [
-        "Book 10:00 AM"
+        "Book 10:00 AM",
+        "Book 11:10 PM"
       ]
     },
     "KGNR": {
@@ -62,5 +63,5 @@
       ]
     }
   },
-  "checked_at": 1798061706
+  "checked_at": 1798076941
 }
