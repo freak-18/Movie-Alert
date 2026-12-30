@@ -28,7 +28,7 @@
       "city_path": "coim",
       "url": "https://in.bookmyshow.com/cinemas/coim/pvr-brookefields-mall-coimbatore/buytickets/PBMC/20261217",
       "showtimes": [
-        "Book 11:00 AM"
+        "Book 09:55 PM"
       ]
     },
     "BWCB": {
@@ -48,7 +48,7 @@
       "city_path": "coim",
       "url": "https://in.bookmyshow.com/cinemas/coim/pvr-alveal-fun-savvy-mall-coimbatore/buytickets/PFSC/20261217",
       "showtimes": [
-        "Book 11:50 AM"
+        "Book 10:20 PM"
       ]
     },
     "KARP": {
@@ -62,5 +62,5 @@
       ]
     }
   },
-  "checked_at": 1798589824
+  "checked_at": 1798641970
 }
